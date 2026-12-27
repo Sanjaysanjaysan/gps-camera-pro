@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="captured_photos"
+        path="photos/" />
+    <files-path
+        name="pdf_reports"
+        path="reports/" />
+    <files-path
+        name="custom_logos"
+        path="logos/" />
+    <cache-path
+        name="shared_cache"
+        path="." />
+</paths>

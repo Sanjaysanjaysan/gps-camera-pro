@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">GPS Camera Pro</string>
+    <string name="app_tagline">HD Location Stamp &amp; Field Documentation</string>
+
+    <!-- Navigation -->
+    <string name="nav_camera">Camera</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="permissions_title">Camera &amp; Precision GPS Access</string>
+    <string name="permissions_subtitle">GPS Camera Pro uses your camera and device GPS strictly while capturing photos. Nothing is uploaded automatically or tracked in the background.</string>
+    <string name="permission_camera_title">Camera Access</string>
+    <string name="permission_camera_desc">Required to display the live HD viewfinder and capture full-resolution original and stamped photographs.</string>
+    <string name="permission_location_title">Precise GPS Location</string>
+    <string name="permission_location_desc">Used only while the camera is active to stamp verified coordinates, address details, and accuracy onto your field photos.</string>
+    <string name="permission_grant_continue">Grant Permissions</string>
+    <string name="permission_continue_without_gps">Continue Without GPS</string>
+    <string name="permission_open_settings">Open App Settings</string>
+
+    <!-- Camera & GPS Status -->
+    <string name="gps_status_locked">GPS Locked</string>
+    <string name="gps_status_last_known">Last Known Fix</string>
+    <string name="gps_status_acquiring">Acquiring GPS…</string>
+    <string name="gps_status_disabled">GPS Disabled</string>
+    <string name="gps_status_permission_denied">Location Permission Off</string>
+    <string name="gps_status_unavailable">Location unavailable</string>
+    <string name="gps_unverified_warning">No verified GPS fix attached</string>
+    <string name="camera_permission_required">Camera permission is required to use the viewfinder.</string>
+    <string name="camera_init_error">Unable to initialize camera hardware.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh_gps">Refresh GPS</string>
+    <string name="action_enable_gps">Enable GPS</string>
+    <string name="action_capture">Capture photo</string>
+    <string name="action_switch_camera">Switch camera</string>
+    <string name="action_flash_mode">Flash mode</string>
+    <string name="action_customize_stamp">Customize stamp</string>
+
+    <!-- Modes -->
+    <string name="mode_personal">Personal</string>
+    <string name="mode_field_work">Field Work</string>
+    <string name="mode_construction">Construction</string>
+    <string name="mode_agriculture">Agriculture</string>
+
+    <!-- Gallery & Details -->
+    <string name="gallery_title">Photo Gallery</string>
+    <string name="gallery_empty_title">No Captured Photos Yet</string>
+    <string name="gallery_empty_desc">Capture your first GPS-stamped photo from the Camera tab to see it organized here.</string>
+    <string name="gallery_search_hint">Search address, project, notes…</string>
+    <string name="detail_original">Original</string>
+    <string name="detail_stamped">Stamped</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_export_original">Export Original</string>
+    <string name="detail_export_stamped">Export Stamped</string>
+    <string name="detail_copy_coords">Copy Coords</string>
+    <string name="detail_open_maps">Open in Maps</string>
+    <string name="detail_delete">Delete</string>
+    <string name="detail_delete_confirm_title">Delete Photo?</string>
+    <string name="detail_delete_confirm_body">This permanently removes both the stamped and original files managed by GPS Camera Pro.</string>
+
+    <!-- Projects & PDF Reports -->
+    <string name="projects_title">Field Projects</string>
+    <string name="projects_new">New Project</string>
+    <string name="projects_empty_title">No Field Projects</string>
+    <string name="projects_empty_desc">Create a construction, inspection, survey, or agriculture project to group photos and generate A4 PDF reports.</string>
+    <string name="report_generate_pdf">Generate A4 PDF Report</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">Settings</string>
+    <string name="stamp_studio_title">Stamp Customization</string>
+    <string name="privacy_policy_title">Privacy &amp; Security Policy</string>
+    <string name="about_title">About GPS Camera Pro</string>
+</resources>
